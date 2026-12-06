@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "weaponmod",
+  "version": "${version}",
+  "name": "Weapon Mod",
+  "description": "Adds an Iron Mace and an Iron Spear.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": { "main": ["com.example.weaponmod.WeaponMod"] },
+  "depends": {
+    "fabricloader": ">=0.4.0",
+    "minecraft": "1.14.x"
+  }
+}

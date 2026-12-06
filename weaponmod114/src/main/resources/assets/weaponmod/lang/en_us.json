@@ -1,0 +1,12 @@
+{
+  "item.weaponmod.iron_mace": "Iron Mace",
+  "item.weaponmod.wooden_spear": "Wooden Spear",
+  "item.weaponmod.stone_spear": "Stone Spear",
+  "item.weaponmod.iron_spear": "Iron Spear",
+  "item.weaponmod.golden_spear": "Golden Spear",
+  "item.weaponmod.diamond_spear": "Diamond Spear",
+  "enchantment.weaponmod.lunge": "Lunge",
+  "enchantment.weaponmod.wind_burst": "Wind Burst",
+  "enchantment.weaponmod.density": "Density",
+  "enchantment.weaponmod.breach": "Breach"
+}
